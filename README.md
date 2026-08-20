@@ -15,11 +15,13 @@
 * 🔭 Currently working as a **Web Developer**
 * 💻 Core Skills:
   * **JavaScript** — Fluent
-  * **Python** — Proficent
-  * **React** — Proficient
+  * **Python** — Fluent
+  * **React** — Fluent
+  * * **FastApi** — Fluent
   * **Node.js** — Proficient
   * **HTML/CSS** — Proficient
   * **PHP & MySQL** — Proficient
+  * **MongoDB** — Fluent
 * 🌱 Currently Learning:
   * Advanced Back-End Development
   * Python
