@@ -47,8 +47,6 @@ Exploring programming and looking forward to continuously improving myself focus
 ## 📫 Contact
 * 📧 Email: **[kharelpawan1@gmail.com](mailto:kharelpawan1@gmail.com)**
 
----
-
 ## 📫 Linkedin
 [LinkedIn](https://www.linkedin.com/in/pawan-kharel-61673a300/?locale=en)
 ---
