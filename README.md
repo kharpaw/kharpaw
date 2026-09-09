@@ -16,8 +16,8 @@
 * 💻 Core Skills:
   * **JavaScript** — Fluent
   * **Python** — Fluent
-  * **React** — Fluent
-  * * **FastApi** — Fluent
+  * **React** — Proficient
+  * * **FastApi** — Proficient
   * **Node.js** — Proficient
   * **HTML/CSS** — Proficient
   * **PHP & MySQL** — Proficient
@@ -26,7 +26,6 @@
   * Advanced Back-End Development
   * Python
 * 💡 Passionate about creating scalable and user-friendly web applications.
-* 🎯 Goal: Build software that helps people and solves real-world problems.
 
 ---
 
