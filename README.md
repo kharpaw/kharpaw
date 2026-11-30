@@ -17,7 +17,7 @@
   * **JavaScript** — Fluent
   * **Python** — Fluent
   * **React** — Proficient
-  * * **FastApi** — Proficient
+  * **FastApi** — Proficient
   * **Node.js** — Proficient
   * **HTML/CSS** — Proficient
   * **PHP & MySQL** — Proficient
