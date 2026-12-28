@@ -1,5 +1,5 @@
 # Hi , It's me Pawan Kharel
-### Software Developer
+### Aspiring AI/ML Engineer | Software Engineer
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=kharpaw&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
@@ -14,23 +14,16 @@
 ## 🚀 About Me
 * 🔭 Currently working as a **Web Developer**
 * 💻 Core Skills:
-  * **JavaScript** — Fluent
-  * **Python** — Fluent
-  * **React** — Proficient
-  * **FastApi** — Proficient
-  * **Node.js** — Proficient
-  * **HTML/CSS** — Proficient
-  * **PHP & MySQL** — Proficient
-  * **MongoDB** — Fluent
-* 🌱 Currently Learning:
-  * Advanced Back-End Development
-  * Python
-* 💡 Passionate about creating scalable and user-friendly web applications.
-
+ 
+- **Strongest:** Python, Javascript/Typescript
+- **Also work with:** React, Node.js, FastAPI, PHP, MySQL, HTML/CSS, WordPress, MongoDb
+- **Learning now:** Machine Learning, Pandas, Numpy, PostgreSQL, Docker, Advanced Backend systems
 ---
 
 ## 📝 Professional Summary
-Exploring programming and looking forward to continuously improving myself focusing more on concepts and how systems scale. I’d really like to get more into low-level programming later on. I can create optimized backends, build systems, infrastructure, some DevOps work, basic websites, and Android/iOS applications, and soon I’ll be able to make games as well :)
+I am a passionate and ambitious individual with a strong interest in AI, modern technologies, and innovation. I enjoy exploring new ideas, solving problems, and creating impactful digital solutions. I am adaptable, curious, and committed to continuously learning and developing my skills.
+
+Although I am young, I see it as an opportunity to grow, explore new possibilities, and gain valuable experience. I am eager to embrace new challenges, learn whatever is necessary, and develop both personally and professionally. My goal is to turn my curiosity, dedication, and willingness to learn into meaningful contributions and lasting impact.
 
 ---
 
