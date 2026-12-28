@@ -10,7 +10,7 @@
 </p>
 
 ---
-* 💻 Core Skills:
+##  💻 Core Skills:
  
 - **Strongest:** Python, Javascript/Typescript
 - **Also work with:** React, Node.js, FastAPI, PHP, MySQL, HTML/CSS, WordPress, MongoDb
