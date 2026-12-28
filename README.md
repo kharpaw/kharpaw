@@ -10,9 +10,6 @@
 </p>
 
 ---
-
-## 🚀 About Me
-* 🔭 Currently working as a **Web Developer**
 * 💻 Core Skills:
  
 - **Strongest:** Python, Javascript/Typescript
